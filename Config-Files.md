@@ -5,7 +5,7 @@ Most important is the RabbitMQ configuration. An example configuration can be vi
 ```json
 	"rabbitmq":{
 		"master_ip": "10.0.0.100",
-		"master_port": 5671,
+		"master_port": 5672,
 		"user": "secpi",
 		"password": "secpi",
 		"cacert": "ca/cacert.pem",
