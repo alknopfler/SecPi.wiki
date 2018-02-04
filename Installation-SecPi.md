@@ -23,7 +23,8 @@ Mon Feb 08 14:44:15 root@raspberrypi2 on /dev/pts/0
 The installer will ask you some things which are required for the installation. The following list describes what the entered values are used for. Don't worry you won't have to read all this text before the installation. Just start the installation and if one options isn't clear check this list for its meaning.
 
 * **User and Group for SecPi:** This is the user under which secpi should run. Normally this will be the user and group `root` because SecPi will most likely require access to the GPIO ports.
-* **Installation Type:** There are three installation types available
+* **Installation Type:** There are four installation types available
+  * **_Complete Auto-installation:_** This will install all the components with the default-install-config params without any question.
   * **_Complete installation:_** This will install the manager, webinterface and worker. For a new setup this will probably the best choice.
   * **_Management Installation:_** This will only install the manager and webinterface. This can be used if the current Raspberry Pi doesn't have any sensors (e.g.: GPIO sensor) or actions (e.g.: webcam) attached. 
   * **_Worker Installation:_** This should be used if you want to add another worker to your setup. It will only install the worker component on your Raspberry Pi.

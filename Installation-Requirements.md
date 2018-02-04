@@ -13,9 +13,8 @@ The following packages are required before the installation:
 
 To install on debian/raspbian:
 ```
-apt-get update
-apt-get install python-pip python-dev python-openssl
-apt-get install rabbitmq-server
+apt-get -y update
+apt-get -y install python-pip python-dev python-openssl python-pygame rabbitmq-server
 ```
 Make sure that your pip version is >1.5 because otherwise the installation of the tweepy module will fail. To update your pip version type `pip install 'pip>1.5' --upgrade`.
 
