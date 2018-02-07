@@ -14,7 +14,9 @@ The following packages are required before the installation:
 To install on debian/raspbian:
 ```
 apt-get -y update
-apt-get -y install python-pip python-dev python-openssl python-pygame rabbitmq-server
+apt-get -y install python-pip python-dev python-openssl python-pygame rabbitmq-server pigpio python-pigpio python3-pigpio
+
+systemctl enable pigpiod
 ```
 Make sure that your pip version is >1.5 because otherwise the installation of the tweepy module will fail. To update your pip version type `pip install 'pip>1.5' --upgrade`.
 
@@ -32,7 +34,6 @@ tweepy
 logging
 netifaces
 python-gsmmodem
-wiringpi2
 ```
 For an always up to date list see [the source code](../blob/master/requirements.txt).
 
