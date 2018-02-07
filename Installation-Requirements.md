@@ -32,6 +32,7 @@ tweepy
 logging
 netifaces
 python-gsmmodem
+wiringpi2
 ```
 For an always up to date list see [the source code](../blob/master/requirements.txt).
 
